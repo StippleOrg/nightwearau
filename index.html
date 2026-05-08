@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NightwearAU</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        warmNeutral: '#F5F5F4',
+                        mutedGrey: '#D1D5DB',
+                        professionalBlue: '#3B82F6'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-gray-800 font-sans leading-relaxed">
+    <!-- Hero Section -->
+    <section class="bg-warmNeutral py-16 px-4 md:py-24 md:px-8 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto text-center">
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Sleep Better in Pure Cotton.</h1>
+            <p class="text-xl md:text-2xl text-gray-700 mb-8 max-w-2xl mx-auto">Nightgowns made for Australian women. Breathable, non-restrictive, and built for every season.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="/shop" class="bg-professionalBlue text-white px-8 py-3 rounded-md text-lg font-medium hover:bg-blue-700 transition">Shop Nightgowns</a>
+                <a href="#features" class="border-2 border-gray-300 text-gray-700 px-8 py-3 rounded-md text-lg font-medium hover:bg-gray-100 transition">See Fabrics & Sizing</a>
+            </div>
+        </div>
+        <!-- Hero background placeholder -->
+        <div class="absolute inset-0 bg-gradient-to-b from-warmNeutral to-white opacity-50"></div>
+        <img src="https://via.placeholder.com/1920x800?text=Calm+Bedroom+Scene" alt="Woman in cotton nightgown in calm bedroom" class="absolute inset-0 w-full h-full object-cover opacity-20">
+    </section>
+
+    <!-- Trust Bar -->
+    <section class="bg-mutedGrey py-4 px-4 md:px-8">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-center md:justify-around items-center gap-8 text-sm text-gray-700">
+            <div class="flex items-center gap-2"><span class="w-5 h-5 bg-green-500 rounded-full"></span> Pure Cotton Fabric</div>
+            <div class="flex items-center gap-2"><span class="w-5 h-5 bg-blue-500 rounded-full"></span> Inclusive Sizing</div>
+            <div class="flex items-center gap-2"><span class="w-5 h-5 bg-red-500 rounded-full"></span> Australian Owned</div>
+            <div class="flex items-center gap-2"><span class="w-5 h-5 bg-yellow-500 rounded-full"></span> Free Returns on First Order</div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-16 px-4 md:py-24 md:px-8 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-12">Why women switch to NightwearAU.</h2>
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <!-- Feature 1 -->
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-professionalBlue rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-white text-xl">🧵</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Cotton that breathes.</h3>
+                    <p class="text-gray-600">Pure and brushed cotton regulates temperature through warm summers and cool winters. No synthetics, no overheating.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-professionalBlue rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-white text-xl">📏</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Cut for real comfort.</h3>
+                    <p class="text-gray-600">Loose, non-restrictive silhouettes with easy fastenings. Designed to move with you, not against you.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-professionalBlue rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-white text-xl">📐</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Sizes that actually fit.</h3>
+                    <p class="text-gray-600">We stock a full size range because a nightgown should fit the woman wearing it, not the other way around.</p>
+                </div>
+            </div>
+            <div class="text-center">
+                <p class="text-gray-600 mb-4">Not sure which fabric suits your climate? Read our <a href="/fabric-guide" class="text-professionalBlue hover:underline">Cotton vs. Synthetic guide</a>.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Showcase -->
+    <section class="py-16 px-4 md:py-24 md:px-8 bg-warmNeutral">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-12">Our nightgowns.</h2>
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <!-- Product 1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://via.placeholder.com/300x400?text=Classic+Cotton+Nightgown" alt="Classic Cotton Nightgown" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Classic Cotton Nightgown</h3>
+                        <p class="text-gray-600 mb-4">Breathable everyday essential for all seasons.</p>
+                        <p class="text-2xl font-bold text-gray-900 mb-4">From $79 AUD</p>
+                        <a href="/product/classic" class="block w-full bg-professionalBlue text-white text-center py-3 rounded-md hover:bg-blue-700 transition">View & Buy</a>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://via.placeholder.com/300x400?text=Brushed+Cotton+Winter+Gown" alt="Brushed Cotton Winter Gown" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Brushed Cotton Winter Gown</h3>
+                        <p class="text-gray-600 mb-4">Soft warmth for cooler nights.</p>
+                        <p class="text-2xl font-bold text-gray-900 mb-4">From $89 AUD</p>
+                        <a href="/product/winter" class="block w-full bg-professionalBlue text-white text-center py-3 rounded-md hover:bg-blue-700 transition">View & Buy</a>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <img src="https://via.placeholder.com/300x400?text=Lightweight+Summer+Nightie" alt="Lightweight Summer Nightie" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Lightweight Summer Nightie</h3>
+                        <p class="text-gray-600 mb-4">Light and airy for hot Australian summers.</p>
+                        <p class="text-2xl font-bold text-gray-900 mb-4">From $69 AUD</p>
+                        <a href="/product/summer" class="block w-full bg-professionalBlue text-white text-center py-3 rounded-md hover:bg-blue-700 transition">View & Buy</a>
+                    </div>
+                </div>
+            </div>
+            <p class="text-center text-gray-600">All orders ship from Australia. Free shipping over $100.</p>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="py-16 px-4 md:py-24 md:px-8 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-12">What our customers say.</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="bg-warmNeutral p-6 rounded-lg">
+                    <div class="flex text-yellow-400 mb-2">★★★★★</div>
+                    <p class="text-gray-700 mb-4">"I stopped waking up overheated the first night I wore it. The cotton makes all the difference."</p>
+                    <p class="font-semibold text-gray-900">— Sandra, QLD</p>
+                </div>
+                <!-- Review 2 -->
+                <div class="bg-warmNeutral p-6 rounded-lg">
+                    <div class="flex text-yellow-400 mb-2">★★★★★</div>
+                    <p class="text-gray-700 mb-4">"Finally a nightgown that fits properly and doesn't bunch up. The cut is generous without being shapeless."</p>
+                    <p class="font-semibold text-gray-900">— Margaret, VIC</p>
+                </div>
+                <!-- Review 3 -->
+                <div class="bg-warmNeutral p-6 rounded-lg">
+                    <div class="flex text-yellow-400 mb-2">★★★★★</div>
+                    <p class="text-gray-700 mb-4">"Bought one as a gift for my mum and she ordered two more herself. Great quality for the price."</p>
+                    <p class="font-semibold text-gray-900">— Joanne, NSW</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Band -->
+    <section class="bg-warmNeutral py-12 px-4 md:py-16 md:px-8 text-center">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Your best night's sleep starts with the right fabric.</h2>
+            <p class="text-xl text-gray-700 mb-8">Free shipping on orders over $100. Easy returns. Ships from Australia.</p>
+            <a href="/shop" class="bg-professionalBlue text-white px-8 py-4 rounded-md text-xl font-semibold hover:bg-blue-700 transition">Shop All Nightgowns</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12 px-4 md:px-8">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-8 mb-8">
+            <!-- Brand -->
+            <div>
+                <h3 class="text-white text-xl font-bold mb-4">NightwearAU</h3>
+                <p class="mb-4">Pure cotton nightgowns for Australian women.</p>
+                <p class="text-sm">ABN: 12 345 678 901</p>
+            </div>
+            <!-- Shop -->
+            <div>
+                <h4 class="text-white font-semibold mb-4">Shop</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="/shop" class="hover:text-white">All Nightgowns</a></li>
+                    <li><a href="/sizing" class="hover:text-white">Sizing Guide</a></li>
+                    <li><a href="/fabric-guide" class="hover:text-white">Fabric Guide</a></li>
+                    <li><a href="/gifts" class="hover:text-white">Gift Ideas</a></li>
+                </ul>
+            </div>
+            <!-- Help -->
+            <div>
+                <h4 class="text-white font-semibold mb-4">Help</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="/shipping" class="hover:text-white">Shipping & Returns</a></li>
+                    <li><a href="/contact" class="hover:text-white">Contact Us</a></li>
+                    <li><a href="/faq" class="hover:text-white">FAQ</a></li>
+                    <li><a href="/privacy" class="hover:text-white">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <!-- Legal -->
+            <div>
+                <h4 class="text-white font-semibold mb-4">Legal</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="/returns" class="hover:text-white">Returns Policy</a></li>
+                    <li><a href="/privacy" class="hover:text-white">Privacy Policy</a></li>
+                    <li><a href="/terms" class="hover:text-white">Terms of Sale</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-t border-gray-700 pt-8 text-center text-sm">
+            <p>© 2026 NightwearAU. All rights reserved. Australian owned and operated.</p>
+            <p class="mt-2 flex justify-center items-center gap-2 text-xs">Payments: Visa Mastercard PayPal Afterpay</p>
+        </div>
+        <div class="text-center mt-4 text-xs text-gray-500">
+            Built by <a href="https://stipple.sh" class="text-professionalBlue hover:underline">Stipple.sh</a>
+        </div>
+    </footer>
+</body>
+</html>
